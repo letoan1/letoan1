@@ -152,17 +152,28 @@ def card(commits, recent, prs, repos, stars, streak, nights, previous=()):
 {panels}</g></svg>
 '''
 
-def render(text, day, values):
-    version = hashlib.sha256(card(*values).encode()).hexdigest()[:16]
+def anime(day):
     clip = WEEK[day.weekday()]
     assert clip['day'] == day.strftime('%A')
     alt = escape(clip['title'], quote=True)
-    block = f'''<!-- daily:start -->
+    return f'''<!-- daily:start -->
 <p align="center">
   <a href="{clip['source']}">
     <img src="{clip['gif']}" width="100%" alt="{alt} via Tenor">
   </a>
-</p>
+</p>'''
+
+
+def rotate_only(text, day):
+    updated, count = re.subn(r'<!-- daily:start -->.*?</p>', lambda _: anime(day), text, flags=re.S)
+    if count != 1:
+        raise ValueError('Expected one anime block')
+    return updated
+
+
+def render(text, day, values):
+    version = hashlib.sha256(card(*values).encode()).hexdigest()[:16]
+    block = f'''{anime(day)}
 
 <a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v={version}" width="100%" alt="GitHub stats — {values[0]:,} lifetime commits, {values[1]:,} commits and {values[2]} public pull requests in 12 months, {values[3]} public original repos and {values[4]} stars"></a>
 <!-- daily:end -->'''
@@ -173,6 +184,11 @@ def render(text, day, values):
 
 if __name__ == '__main__':
     today = datetime.now(ZONE)
+    if not os.environ.get('PROFILE_COMMIT_TOTALS'):
+        path = Path('README.md')
+        path.write_text(rotate_only(path.read_text(), today))
+        print("Kept the last verified stats card.")
+        raise SystemExit(0)
     current = stats()
     state = Path('scripts/unlocked.json')
     previous = set(json.loads(state.read_text())) if state.exists() else set()

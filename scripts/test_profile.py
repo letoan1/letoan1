@@ -57,3 +57,9 @@ assert len(all_badges) == 6
 assert achievements([0]*6,all_badges)[0] == all_badges
 assert image_url(values) != image_url((*values[:5], 30, 6))
 print("Passed 9 ranks, 6 unlock thresholds and persistent unlocks")
+
+from update import rotate_only
+before = render(text, start, values)
+after = rotate_only(before, start+timedelta(days=1))
+assert WEEK[1]['gif'] in after
+assert before.split('</p>')[1] == after.split('</p>')[1]

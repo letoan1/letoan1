@@ -1,23 +1,45 @@
 name: Daily anime profile
 on:
   schedule:
-    - cron: '17 17 * * *' # 00:17 in Vietnam the next day
+    - cron: '17 17 * * *' # 00:17 Vietnam time
   workflow_dispatch:
-permissions:
-  contents: write
+permissions: {}
 concurrency:
   group: daily-profile
   cancel-in-progress: false
 jobs:
-  update:
+  collect:
     if: github.repository == 'letoan1/letoan1' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    outputs:
+      totals: ${{ steps.stats.outputs.totals }}
+      pending: ${{ steps.stats.outputs.pending }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - name: Render today's GIF and public stats
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify aggregate calculations
+        run: python3 scripts/test_collect.py
+      - name: Collect aggregate counts
+        id: stats
         env:
-          PROFILE_COMMIT_TOTALS: ${{ vars.PROFILE_COMMIT_TOTALS }}
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: python3 scripts/collect.py
+  update:
+    needs: collect
+    if: ${{ !cancelled() && github.repository == 'letoan1/letoan1' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render anime and verified stats
+        env:
+          PROFILE_COMMIT_TOTALS: ${{ needs.collect.outputs.pending == 'true' && vars.PROFILE_COMMIT_TOTALS || needs.collect.outputs.totals }}
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/test_profile.py
@@ -28,5 +50,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md status.svg scripts/unlocked.json
           git diff --cached --quiet && exit 0
-          git commit -m "Refresh daily anime and public stats"
+          git commit -m "Refresh daily anime and aggregate profile stats"
           git push origin HEAD:main

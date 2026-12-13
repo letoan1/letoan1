@@ -1,6 +1,7 @@
 """Render the daily profile. Run from the repository root."""
 import json
 import re
+import os
 import subprocess
 from datetime import datetime
 from pathlib import Path
@@ -13,7 +14,6 @@ QUERY = """
 query($cursor:String) {
   user(login:"letoan1") {
     contributionsCollection {
-      totalCommitContributions
       totalPullRequestContributions
     }
     repositories(privacy:PUBLIC, ownerAffiliations:OWNER, isFork:false,
@@ -24,6 +24,13 @@ query($cursor:String) {
   }
 }
 """
+
+def commit_totals(raw):
+    values = json.loads(raw)
+    if (not isinstance(values, list) or len(values) != 2 or
+            any(type(n) is not int for n in values) or not 0 <= values[1] <= values[0]):
+        raise ValueError("Expected two aggregate commit counts")
+    return tuple(values)
 
 def stats():
     stars = repos = 0
@@ -39,29 +46,31 @@ def stats():
             break
         page = ['-f','cursor='+items['pageInfo']['endCursor']]
     activity = user['contributionsCollection']
-    return activity['totalCommitContributions'], activity['totalPullRequestContributions'], repos, stars
+    return (*commit_totals(os.environ['PROFILE_COMMIT_TOTALS']), activity['totalPullRequestContributions'], repos, stars)
 
-def card(commits, prs, repos, stars):
+def card(commits, recent, prs, repos, stars):
     xp = commits + 5*prs + 10*repos + 2*stars
     level = 1 + xp//100
     rank = 'EDCBAS'[min(5,level//5)]
-    labels = ['COMMITS','PULL REQUESTS','REPOSITORIES','STARS']
+    labels = ['COMMITS','COMMITS','PULL REQUESTS','REPOSITORIES','STARS']
     icons = [
         'M-16 0H-7M7 0H16M7 0A7 7 0 1 0 -7 0A7 7 0 1 0 7 0',
         'M-9 -7V7M9 7V-5Q9 -10 4 -10H0L4 -14M0 -10L4 -6M-6 -10A3 3 0 1 1 -12 -10A3 3 0 1 1 -6 -10M-6 10A3 3 0 1 1 -12 10A3 3 0 1 1 -6 10M12 10A3 3 0 1 1 6 10A3 3 0 1 1 12 10',
         'M-11 9V-10Q-11 -13 -7 -13H10V13H-7Q-15 13 -10 6H10M-5 -8V0',
         'M0 -15L4 -5L15 -4L7 3L9 14L0 9L-9 14L-7 3L-15 -4L-4 -5Z']
+    icons.insert(1, 'M-12 -9H12V13H-12ZM-12 -2H12M-6 -13V-6M6 -13V-6M-5 5H5')
+    captions = ['ALL TIME','LAST 12 MONTHS','LAST 12 MONTHS','PUBLIC · NON-FORK','PUBLIC · NON-FORK']
     rows = ''
-    for i,(name,n,path) in enumerate(zip(labels,[commits,prs,repos,stars],icons)):
-        x = 68 + 232*i
+    for i,(name,n,path) in enumerate(zip(labels,[commits,recent,prs,repos,stars],icons)):
+        x = 57 + 183*i
         rows += f'''<g transform="translate({x} 250)">
           <path d="{path}" fill="none" stroke="#61eaff" stroke-width="2.6" stroke-linejoin="round"/>
-          <text x="28" y="7" font-size="18" fill="#b4d3fc">{name}</text>
-          <text x="-12" y="60" font-size="45" font-weight="bold">{n:,}</text>
-          <text x="-10" y="87" font-size="16" fill="#94abd4">{'LAST 12 MONTHS' if i < 2 else 'PUBLIC · NON-FORK'}</text>
+          <text x="23" y="6" font-size="16" fill="#b4d3fc">{name}</text>
+          <text x="-12" y="60" font-size="40" font-weight="bold">{n:,}</text>
+          <text x="-10" y="87" font-size="14" fill="#94abd4">{captions[i]}</text>
         </g>'''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" width="980" height="380">
-<title>Le Van Toan • Level {level} • {commits} commits, {prs} PRs, {repos} repositories, {stars} stars</title>
+<title>Le Van Toan • Level {level} • {commits} lifetime commits, {recent} in 12 months, {prs} PRs, {repos} repositories, {stars} stars</title>
 <defs>
  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101e49"/><stop offset=".6" stop-color="#060e22"/><stop offset="1" stop-color="#201045"/></linearGradient>
  <linearGradient id="edge"><stop stop-color="#69faff"/><stop offset=".5" stop-color="#3067ff"/><stop offset="1" stop-color="#ae75ff"/></linearGradient>
@@ -86,7 +95,7 @@ def card(commits, prs, repos, stars):
 <rect x="110" y="180" width="680" height="13" rx="2" fill="#20365d"/>
 <rect x="110" y="180" width="{6.8*(xp%100):.1f}" height="13" rx="2" fill="url(#edge)"/>
 <text x="925" y="195" text-anchor="end" font-size="19">{xp%100} / 100</text>
-<path d="M52 218H928M272 238V338M504 238V338M736 238V338" stroke="#324878"/>
+<path d="M52 218H928M215 238V338M398 238V338M581 238V338M764 238V338" stroke="#324878"/>
 {rows}</g></svg>
 '''
 
@@ -101,7 +110,7 @@ def render(text, day, values):
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="./status.svg" width="100%" alt="GitHub stats — {values[0]} commits and {values[1]} pull requests in 12 months, {values[2]} public original repos and {values[3]} stars"></a>
+<a href="./scripts/README.md"><img src="./status.svg" width="100%" alt="GitHub stats — {values[0]:,} lifetime commits, {values[1]:,} commits and {values[2]} public pull requests in 12 months, {values[3]} public original repos and {values[4]} stars"></a>
 <!-- daily:end -->'''
     updated, count = re.subn(r'<!-- daily:start -->.*?<!-- daily:end -->',lambda _:block,text,flags=re.S)
     if count != 1:

@@ -17,6 +17,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Render today's GIF and public stats
         env:
+          PROFILE_COMMIT_TOTALS: ${{ vars.PROFILE_COMMIT_TOTALS }}
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/test_profile.py

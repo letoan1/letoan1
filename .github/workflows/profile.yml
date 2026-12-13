@@ -3,13 +3,18 @@ on:
   schedule:
     - cron: '17 17 * * *' # 00:17 Vietnam time
   workflow_dispatch:
+    inputs:
+      stats_only:
+        description: Refresh stats without rotating the anime
+        type: boolean
+        default: false
 permissions: {}
 concurrency:
   group: daily-profile
   cancel-in-progress: false
 jobs:
   collect:
-    if: github.repository == 'letoan1/letoan1' && github.ref == 'refs/heads/main'
+    if: inputs.stats_only != true && github.repository == 'letoan1/letoan1' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
@@ -37,9 +42,12 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
       - name: Render anime and verified stats
         env:
-          PROFILE_COMMIT_TOTALS: ${{ needs.collect.outputs.pending == 'true' && vars.PROFILE_COMMIT_TOTALS || needs.collect.outputs.totals }}
+          STATS_ONLY: ${{ inputs.stats_only && '1' || '0' }}
+          PROFILE_COMMIT_TOTALS: ${{ (inputs.stats_only || needs.collect.outputs.pending == 'true') && vars.PROFILE_COMMIT_TOTALS || needs.collect.outputs.totals }}
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/test_profile.py

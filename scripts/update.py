@@ -171,9 +171,16 @@ def rotate_only(text, day):
     return updated
 
 
-def render(text, day, values):
+def render(text, day, values, stats_only=False):
+    if stats_only:
+        current = re.findall(r'<!-- daily:start -->.*?</p>', text, flags=re.S)
+        if len(current) != 1:
+            raise ValueError('Missing or duplicate anime block')
+        header = current[0]
+    else:
+        header = anime(day)
     version = hashlib.sha256(card(*values).encode()).hexdigest()[:16]
-    block = f'''{anime(day)}
+    block = f'''{header}
 
 <a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v={version}" width="100%" alt="GitHub stats — {values[0]:,} lifetime commits, {values[1]:,} commits and {values[2]} public pull requests in 12 months, {values[3]} public original repos and {values[4]} stars"></a>
 <!-- daily:end -->'''
@@ -184,7 +191,10 @@ def render(text, day, values):
 
 if __name__ == '__main__':
     today = datetime.now(ZONE)
+    stats_only = os.environ.get('STATS_ONLY') == '1'
     if not os.environ.get('PROFILE_COMMIT_TOTALS'):
+        if stats_only:
+            raise SystemExit('Missing aggregate snapshot')
         path = Path('README.md')
         path.write_text(rotate_only(path.read_text(), today))
         print("Kept the last verified stats card.")
@@ -198,8 +208,8 @@ if __name__ == '__main__':
     earned, _ = achievements((total,streak,nights,repos,stars,total),previous)
     values = (*current, sorted(earned))
     readme = Path('README.md')
-    updated = render(readme.read_text(), today, values)
+    updated = render(readme.read_text(), today, values, stats_only=stats_only)
     Path('status.svg').write_text(card(*values))
     state.write_text(json.dumps(sorted(earned)) + "\n")
     readme.write_text(updated)
-    print(today.date(), WEEK[today.weekday()]['title'], len(earned), 'achievements')
+    print(today.date(), 'Stats only' if stats_only else WEEK[today.weekday()]['title'], len(earned), 'achievements')

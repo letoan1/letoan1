@@ -63,3 +63,12 @@ before = render(text, start, values)
 after = rotate_only(before, start+timedelta(days=1))
 assert WEEK[1]['gif'] in after
 assert before.split('</p>')[1] == after.split('</p>')[1]
+
+tomorrow = start + timedelta(days=1)
+new_values = (values[0]+1, *values[1:])
+refreshed = render(before, tomorrow, new_values, stats_only=True)
+assert refreshed.split('</p>')[0] == before.split('</p>')[0]
+assert refreshed.split('</p>')[1] != before.split('</p>')[1]
+assert render(refreshed, tomorrow, new_values, stats_only=True) == refreshed
+assert render(refreshed, tomorrow, new_values) == render(after, tomorrow, new_values)
+print("Passed stats-only refresh, next-day rotation and no-op checks")

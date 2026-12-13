@@ -1,4 +1,4 @@
-<img src="./banner.png" width="715" alt="Hello, I’m Le Van Toan — I build what I wish existed">
+<img src="./banner-builder.png" width="715" alt="Hello, I’m Le Van Toan — I build what I wish existed">
 
 > Sometimes a developer, sometimes a designer. Always a builder.
 

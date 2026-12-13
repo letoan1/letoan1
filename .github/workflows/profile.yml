@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       stats_only:
-        description: Refresh stats without rotating the anime
+        description: Use saved stats and ensure today’s anime is displayed
         type: boolean
         default: false
 permissions: {}

@@ -1,6 +1,6 @@
 # Player stats
 
-The two commit counts cover all time and the last 12 months by author date in Vietnam. A local job checks commit counts every three hours and sends only aggregate numbers to GitHub. It triggers a stats refresh without rotating the GIF. The daily workflow rotates the GIF even when the Mac is offline. Pull requests use public contributions over the last 12 months. Repository and star counts cover all public, non-fork repositories owned by letoan1. The publisher uses the repository token and skips commits when the files are unchanged.
+The two commit counts cover all time and the last 12 months by author date in Vietnam. A local job checks commit counts every three hours and sends only aggregate numbers to GitHub. Each refresh also checks the GIF against the current weekday in Vietnam, even when the counts are unchanged. The daily workflow rotates the GIF even when the Mac is offline. Pull requests use public contributions over the last 12 months. Repository and star counts cover all public, non-fork repositories owned by letoan1. The publisher uses the repository token and skips commits when the files are unchanged.
 
 Each lifetime commit earns 1 XP (the 12-month count is shown for context only), each pull request 5 XP, each original repository 10 XP and each star 2 XP. Level starts at 1 and increases every 100 XP. The bar shows progress toward the next level. These are custom profile scores. They can decrease as contributions leave the rolling window.
 

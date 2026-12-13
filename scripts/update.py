@@ -1,4 +1,5 @@
 """Render the daily profile. Run from the repository root."""
+import hashlib
 import json
 import re
 import os
@@ -100,6 +101,7 @@ def card(commits, recent, prs, repos, stars):
 '''
 
 def render(text, day, values):
+    version = hashlib.sha256(card(*values).encode()).hexdigest()[:16]
     clip = WEEK[day.weekday()]
     assert clip['day'] == day.strftime('%A')
     alt = escape(clip['title'], quote=True)
@@ -110,7 +112,7 @@ def render(text, day, values):
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="./status.svg" width="100%" alt="GitHub stats — {values[0]:,} lifetime commits, {values[1]:,} commits and {values[2]} public pull requests in 12 months, {values[3]} public original repos and {values[4]} stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v={version}" width="100%" alt="GitHub stats — {values[0]:,} lifetime commits, {values[1]:,} commits and {values[2]} public pull requests in 12 months, {values[3]} public original repos and {values[4]} stars"></a>
 <!-- daily:end -->'''
     updated, count = re.subn(r'<!-- daily:start -->.*?<!-- daily:end -->',lambda _:block,text,flags=re.S)
     if count != 1:

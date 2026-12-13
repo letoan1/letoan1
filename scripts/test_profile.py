@@ -29,3 +29,12 @@ assert '2,500' in sample and '1,250' in sample
 assert 'Level 29' in sample and '>77 / 100<' in sample and '>S<' in sample
 assert 'Level 29' in card(2500,0,31,21,6)
 print("Passed aggregate validation and lifetime XP checks")
+
+values = (120, 60, 55, 16, 7)
+def image_url(numbers):
+    doc = render(text, start, numbers)
+    return doc.split('src="')[-1].split('"')[0]
+
+assert 'status.svg?v=' in image_url(values)
+assert image_url(values) != image_url((values[0]+1, *values[1:]))
+print("Passed stats URL versioning checks")

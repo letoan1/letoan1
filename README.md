@@ -7,8 +7,10 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-satoru-gojo-the-strongest-jujutsu-sorcerer-jujutsu-kaisen-gif-13043548896363766693">
-    <img src="https://media1.tenor.com/m/tQP-nRIzY6UAAAAC/domain-expansion-gojo-satoru.gif" width="100%" alt="Gojo Satoru performing Unlimited Void in Jujutsu Kaisen via Tenor">
+  <a href="https://tenor.com/view/frieren-anime-frieren-season-2-gif-7074189611822513060">
+    <img src="https://media1.tenor.com/m/YiyR-KZwe6QAAAAC/frieren-anime.gif" width="100%" alt="Frieren / Beyond Journey’s End via Tenor">
   </a>
 </p>
+
+<a href="./scripts/README.md"><img src="./status.svg" width="100%" alt="GitHub stats — 214 commits and 31 pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

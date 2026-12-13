@@ -6,7 +6,7 @@
 - ⚡ Shipping faster with AI, learning along the way.
 
 <p align="center">
-  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-gif-5021498551327588842">
-    <img src="https://media1.tenor.com/m/Ra_yU9AFAeoAAAAC/domain-expansion-gojo-satoru.gif" width="480" alt="Gojo Satoru performing Unlimited Void in Jujutsu Kaisen via Tenor">
+  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-satoru-gojo-the-strongest-jujutsu-sorcerer-jujutsu-kaisen-gif-13043548896363766693">
+    <img src="https://media1.tenor.com/m/tQP-nRIzY6UAAAAC/domain-expansion-gojo-satoru.gif" width="100%" alt="Gojo Satoru performing Unlimited Void in Jujutsu Kaisen via Tenor">
   </a>
 </p>

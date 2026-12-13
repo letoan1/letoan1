@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" width="980" height="380">
-<title>Le Van Toan • Level 29 • 2435 lifetime commits, 1348 in 12 months, 31 PRs, 21 repositories, 6 stars</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640">
+<title>Le Van Toan • Level 29 • Rank C · Elite Hunter • 1/6 achievements • 2436 lifetime commits, 1349 in 12 months, 31 PRs, 21 repositories, 6 stars</title>
 <defs>
  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101e49"/><stop offset=".6" stop-color="#060e22"/><stop offset="1" stop-color="#201045"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="#69faff"/><stop offset=".5" stop-color="#3067ff"/><stop offset="1" stop-color="#ae75ff"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#69faff"/><stop offset=".5" stop-color="#3067ff"/><stop offset="1" stop-color="#58cbff"/></linearGradient>
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0H34" fill="none" stroke="#6fafff" opacity=".09"/></pattern>
 </defs>
-<rect width="980" height="380" rx="12" fill="url(#bg)"/>
-<rect width="980" height="380" fill="url(#grid)"/>
-<path d="M12 50L50 12H930L968 50V330L930 368H50L12 330Z" fill="none" stroke="url(#edge)" stroke-width="2"/>
-<path d="M14 106V52L53 14H135 M845 366H927L966 328V274" fill="none" stroke="url(#edge)" stroke-width="5"/>
+<rect width="980" height="640" rx="12" fill="url(#bg)"/>
+<rect width="980" height="640" fill="url(#grid)"/>
+<path d="M12 50L50 12H930L968 50V590L930 628H50L12 590Z" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<path d="M14 106V52L53 14H135 M845 626H927L966 588V534" fill="none" stroke="url(#edge)" stroke-width="5"/>
 <g font-family="Menlo,Consolas,monospace" fill="#edfaff">
 <text x="54" y="54" fill="#6feaff" font-size="19" letter-spacing="4">[ SYSTEM STATUS ]</text>
 <text x="54" y="111" font-family="Arial,sans-serif" font-weight="bold" font-size="44">LE VAN TOAN</text>
-<text x="56" y="146" font-size="19" fill="#afcaff" letter-spacing="2">CLASS / SOFTWARE MAKER</text>
+<text x="56" y="146" font-size="19" fill="#afcaff" letter-spacing="1.2" fill-opacity=".95">ELITE HUNTER  ·  SOFTWARE MAKER</text>
 <text x="782" y="59" text-anchor="end" font-size="18" fill="#afcaff" letter-spacing="3">LEVEL</text>
 <text x="782" y="123" text-anchor="end" font-size="62" font-weight="bold">29</text>
 <g transform="translate(875 94)">
-<path d="M0 -63L55 -31V31L0 63L-55 31V-31Z" stroke="#a886ff" fill="#231b56" stroke-width="2"/>
-<path d="M0 -55L48 -27V27L0 55L-48 27V-27Z" stroke="#715bc5" fill="none"/>
-<text text-anchor="middle" y="12" font-weight="bold" font-size="55" fill="#e0d7ff">S</text>
+<path d="M0 -63L55 -31V31L0 63L-55 31V-31Z" stroke="#58cbff" fill="#14213f" stroke-width="2"/>
+<path d="M0 -55L48 -27V27L0 55L-48 27V-27Z" stroke="#58cbff" fill="none"/>
+<text text-anchor="middle" y="12" font-weight="bold" font-size="55" fill="#58cbff">C</text>
 <text text-anchor="middle" y="35" font-size="14" fill="#ccbfff">RANK</text></g>
 <text x="55" y="195" font-size="19" fill="#6feaff">EXP</text>
 <rect x="110" y="180" width="680" height="13" rx="2" fill="#20365d"/>
-<rect x="110" y="180" width="81.6" height="13" rx="2" fill="url(#edge)"/>
-<text x="925" y="195" text-anchor="end" font-size="19">12 / 100</text>
+<rect x="110" y="180" width="88.4" height="13" rx="2" fill="url(#edge)"/>
+<text x="925" y="195" text-anchor="end" font-size="19">13 / 100</text>
 <path d="M52 218H928M215 238V338M398 238V338M581 238V338M764 238V338" stroke="#324878"/>
 <g transform="translate(57 250)">
           <path d="M-16 0H-7M7 0H16M7 0A7 7 0 1 0 -7 0A7 7 0 1 0 7 0" fill="none" stroke="#61eaff" stroke-width="2.6" stroke-linejoin="round"/>
           <text x="23" y="6" font-size="16" fill="#b4d3fc">COMMITS</text>
-          <text x="-12" y="60" font-size="40" font-weight="bold">2,435</text>
+          <text x="-12" y="60" font-size="40" font-weight="bold">2,436</text>
           <text x="-10" y="87" font-size="14" fill="#94abd4">ALL TIME</text>
         </g><g transform="translate(240 250)">
           <path d="M-12 -9H12V13H-12ZM-12 -2H12M-6 -13V-6M6 -13V-6M-5 5H5" fill="none" stroke="#61eaff" stroke-width="2.6" stroke-linejoin="round"/>
           <text x="23" y="6" font-size="16" fill="#b4d3fc">COMMITS</text>
-          <text x="-12" y="60" font-size="40" font-weight="bold">1,348</text>
+          <text x="-12" y="60" font-size="40" font-weight="bold">1,349</text>
           <text x="-10" y="87" font-size="14" fill="#94abd4">LAST 12 MONTHS</text>
         </g><g transform="translate(423 250)">
           <path d="M-9 -7V7M9 7V-5Q9 -10 4 -10H0L4 -14M0 -10L4 -6M-6 -10A3 3 0 1 1 -12 -10A3 3 0 1 1 -6 -10M-6 10A3 3 0 1 1 -12 10A3 3 0 1 1 -6 10M12 10A3 3 0 1 1 6 10A3 3 0 1 1 12 10" fill="none" stroke="#61eaff" stroke-width="2.6" stroke-linejoin="round"/>
@@ -50,4 +50,44 @@
           <text x="23" y="6" font-size="16" fill="#b4d3fc">STARS</text>
           <text x="-12" y="60" font-size="40" font-weight="bold">6</text>
           <text x="-10" y="87" font-size="14" fill="#94abd4">PUBLIC · NON-FORK</text>
-        </g></g></svg>
+        </g>
+<path d="M50 361H930" stroke="#324878"/>
+<text x="46" y="399" font-size="19" fill="#58cbff" letter-spacing="2">[ ACHIEVEMENTS ]  1 / 6</text>
+<text x="932" y="399" font-size="17" fill="#a8bde4" text-anchor="end">NEXT RANK / B AT LV 35</text>
+<g transform="translate(44 424)">
+<rect width="290" height="82" rx="9" fill="#0a2c37" stroke="#2a897f"/>
+<g transform="translate(34 41)" stroke="#6dfadd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -17C-3 -9 -12 -2 -12 4A12 12 0 1 0 12 4C12 -2 3 -9 0 -17ZM-6 4Q-6 9 -1 10"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#ecfffa">First Blood</text>
+<text x="65" y="59" font-size="15" fill="#6dfadd">100 commits</text>
+<path transform="translate(260 25)" d="M-7 0L-2 5L8 -6" fill="none" stroke="#6dfadd" stroke-width="2.3" stroke-linecap="round"/>
+</g><g transform="translate(344 424)">
+<rect width="290" height="82" rx="9" fill="#101a35" stroke="#34466b"/>
+<g transform="translate(34 41)" stroke="#91a6ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 -17Q5 -9 -1 -4L-7 -10Q-22 12 0 16Q18 15 12 -6L8 -2Q9 -10 2 -17ZM0 14Q-8 10 1 2Q8 11 0 14Z"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#c5d2ee">Unstoppable</text>
+<text x="65" y="59" font-size="15" fill="#91a6ce">25 / 30 days</text>
+<path transform="translate(260 25)" d="M-6 -1H6V8H-6ZM-4 -1V-4A4 4 0 0 1 4 -4V-1" fill="none" stroke="#91a6ce" stroke-width="2.3" stroke-linecap="round"/>
+</g><g transform="translate(644 424)">
+<rect width="290" height="82" rx="9" fill="#101a35" stroke="#34466b"/>
+<g transform="translate(34 41)" stroke="#91a6ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 -15A15 15 0 1 0 15 5A13 13 0 0 1 3 -15ZM11 -13V-5M7 -9H15"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#c5d2ee">Night Hunter</text>
+<text x="65" y="59" font-size="15" fill="#91a6ce">81 / 100 night commits</text>
+<path transform="translate(260 25)" d="M-6 -1H6V8H-6ZM-4 -1V-4A4 4 0 0 1 4 -4V-1" fill="none" stroke="#91a6ce" stroke-width="2.3" stroke-linecap="round"/>
+</g><g transform="translate(44 518)">
+<rect width="290" height="82" rx="9" fill="#101a35" stroke="#34466b"/>
+<g transform="translate(34 41)" stroke="#91a6ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -14L17 -6L0 2L-17 -6ZM-17 1L0 9L17 1M-17 8L0 16L17 8"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#c5d2ee">Shadow Army</text>
+<text x="65" y="59" font-size="15" fill="#91a6ce">21 / 50 repos</text>
+<path transform="translate(260 25)" d="M-6 -1H6V8H-6ZM-4 -1V-4A4 4 0 0 1 4 -4V-1" fill="none" stroke="#91a6ce" stroke-width="2.3" stroke-linecap="round"/>
+</g><g transform="translate(344 518)">
+<rect width="290" height="82" rx="9" fill="#101a35" stroke="#34466b"/>
+<g transform="translate(34 41)" stroke="#91a6ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -16L5 -5L16 -4L8 4L10 15L0 9L-10 15L-8 4L-16 -4L-5 -5Z"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#c5d2ee">Rising Star</text>
+<text x="65" y="59" font-size="15" fill="#91a6ce">6 / 100 stars</text>
+<path transform="translate(260 25)" d="M-6 -1H6V8H-6ZM-4 -1V-4A4 4 0 0 1 4 -4V-1" fill="none" stroke="#91a6ce" stroke-width="2.3" stroke-linecap="round"/>
+</g><g transform="translate(644 518)">
+<rect width="290" height="82" rx="9" fill="#101a35" stroke="#34466b"/>
+<g transform="translate(34 41)" stroke="#91a6ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -13C-16 -13 -19 5 -9 9V15H9V9C19 5 16 -13 0 -13ZM-8 -1L-4 2M8 -1L4 2M-3 15V10M3 15V10"/></g>
+<text x="65" y="32" font-size="20" font-weight="bold" fill="#c5d2ee">No Life</text>
+<text x="65" y="59" font-size="15" fill="#91a6ce">2,436 / 10,000 commits</text>
+<path transform="translate(260 25)" d="M-6 -1H6V8H-6ZM-4 -1V-4A4 4 0 0 1 4 -4V-1" fill="none" stroke="#91a6ce" stroke-width="2.3" stroke-linecap="round"/>
+</g></g></svg>

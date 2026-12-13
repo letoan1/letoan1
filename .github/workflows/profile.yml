@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md status.svg
+          git add README.md status.svg scripts/unlocked.json
           git diff --cached --quiet && exit 0
           git commit -m "Refresh daily anime and public stats"
           git push origin HEAD:main

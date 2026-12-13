@@ -4,3 +4,5 @@
 
 - 🛠️ Turning ideas into products, from web apps to native experiences.
 - ⚡ Shipping faster with AI, learning along the way.
+
+<img src="./night-signal.gif" width="100%" alt="Rain falls over a blue skyline as a courier’s eye lights up">

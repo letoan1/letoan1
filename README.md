@@ -5,4 +5,8 @@
 - 🛠️ Turning ideas into products, from web apps to native experiences.
 - ⚡ Shipping faster with AI, learning along the way.
 
-<img src="./night-signal.gif" width="100%" alt="Rain falls over a blue skyline as a courier’s eye lights up">
+<p align="center">
+  <a href="https://giphy.com/gifs/japan-your-name-makoto-shinkai-xUNd9YbZxUobLqOKhW">
+    <img src="https://media.giphy.com/media/xUNd9YbZxUobLqOKhW/giphy.gif" width="480" alt="Your Name — comet streaking across the night sky via GIPHY">
+  </a>
+</p>

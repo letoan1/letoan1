@@ -12,5 +12,5 @@
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=62ababdee0907603" width="100%" alt="GitHub stats — 2,441 lifetime commits, 1,354 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=7a30b9840ec141e1" width="100%" alt="GitHub stats — 2,444 lifetime commits, 1,357 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

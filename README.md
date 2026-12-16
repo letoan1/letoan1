@@ -7,10 +7,10 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/mangekyou-sharingan-itachi-uchiha-gif-18922889">
-    <img src="https://media1.tenor.com/m/brABlzlHDZ8AAAAC/mangekyou-sharingan-itachi-uchiha.gif" width="100%" alt="Itachi / Mangekyo Sharingan via Tenor">
+  <a href="https://tenor.com/view/aot-levi-attack-on-titan-levi-ackerman-odm-gear-gif-25312768">
+    <img src="https://media.tenor.com/IhMKTDeLzj8AAAAM/aot-levi.gif" width="100%" alt="Levi / Attack on Titan via Tenor">
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=0493173e86a8b1e5" width="100%" alt="GitHub stats — 2,471 lifetime commits, 1,384 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=1a976a69c1607f6e" width="100%" alt="GitHub stats — 2,472 lifetime commits, 1,384 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

@@ -7,10 +7,10 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/aot-levi-attack-on-titan-levi-ackerman-odm-gear-gif-25312768">
-    <img src="https://media.tenor.com/IhMKTDeLzj8AAAAM/aot-levi.gif" width="100%" alt="Levi / Attack on Titan via Tenor">
+  <a href="https://tenor.com/view/sung-jin-woo-arise-hunter-rank-s-healer-gif-14686488094122688635">
+    <img src="https://media1.tenor.com/m/y9DjG_gvwHsAAAAd/sung-jin-woo-arise.gif" width="100%" alt="Sung Jinwoo / Solo Leveling via Tenor">
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=f0d10276a9f95a81" width="100%" alt="GitHub stats — 2,488 lifetime commits, 1,400 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=54e3d33fa891b32d" width="100%" alt="GitHub stats — 2,489 lifetime commits, 1,401 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

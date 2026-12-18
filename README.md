@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/sung-jin-woo-arise-hunter-rank-s-healer-gif-14686488094122688635">
-    <img src="https://media1.tenor.com/m/y9DjG_gvwHsAAAAd/sung-jin-woo-arise.gif" width="100%" alt="Sung Jinwoo / Solo Leveling via Tenor">
+  <a href="https://tenor.com/view/luffy-gear-5-gear-fifth-moon-one-piece-gif-11534166486803049334">
+    <img src="https://media1.tenor.com/m/oBGXTyIca3YAAAAC/luffy-gear-5.gif" width="100%" alt="Luffy / Gear Five via Tenor">
   </a>
 </p>
 

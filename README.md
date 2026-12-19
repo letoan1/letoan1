@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/luffy-gear-5-gear-fifth-moon-one-piece-gif-11534166486803049334">
-    <img src="https://media1.tenor.com/m/oBGXTyIca3YAAAAC/luffy-gear-5.gif" width="100%" alt="Luffy / Gear Five via Tenor">
+  <a href="https://tenor.com/view/frieren-anime-frieren-season-2-gif-7074189611822513060">
+    <img src="https://media1.tenor.com/m/YiyR-KZwe6QAAAAC/frieren-anime.gif" width="100%" alt="Frieren / Beyond Journey’s End via Tenor">
   </a>
 </p>
 

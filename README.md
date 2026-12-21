@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-satoru-gojo-the-strongest-jujutsu-sorcerer-jujutsu-kaisen-gif-13043548896363766693">
-    <img src="https://media1.tenor.com/m/tQP-nRIzY6UAAAAC/domain-expansion-gojo-satoru.gif" width="100%" alt="Gojo / Unlimited Void via Tenor">
+  <a href="https://tenor.com/view/killua-godspeed-gif-18471897">
+    <img src="https://media1.tenor.com/m/FNCsZ8mGT3kAAAAC/killua-godspeed.gif" width="100%" alt="Killua / Godspeed via Tenor">
   </a>
 </p>
 

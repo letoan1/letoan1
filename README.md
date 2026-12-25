@@ -7,10 +7,10 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/sung-jin-woo-arise-hunter-rank-s-healer-gif-14686488094122688635">
-    <img src="https://media1.tenor.com/m/y9DjG_gvwHsAAAAd/sung-jin-woo-arise.gif" width="100%" alt="Sung Jinwoo / Solo Leveling via Tenor">
+  <a href="https://tenor.com/view/luffy-gear-5-gear-fifth-moon-one-piece-gif-11534166486803049334">
+    <img src="https://media1.tenor.com/m/oBGXTyIca3YAAAAC/luffy-gear-5.gif" width="100%" alt="Luffy / Gear Five via Tenor">
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=737c9a3ccd24dc2c" width="100%" alt="GitHub stats — 2,521 lifetime commits, 1,427 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=14423f228b4c0d7d" width="100%" alt="GitHub stats — 2,529 lifetime commits, 1,434 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/frieren-anime-frieren-season-2-gif-7074189611822513060">
-    <img src="https://media1.tenor.com/m/YiyR-KZwe6QAAAAC/frieren-anime.gif" width="100%" alt="Frieren / Beyond Journey’s End via Tenor">
+  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-satoru-gojo-the-strongest-jujutsu-sorcerer-jujutsu-kaisen-gif-13043548896363766693">
+    <img src="https://media1.tenor.com/m/tQP-nRIzY6UAAAAC/domain-expansion-gojo-satoru.gif" width="100%" alt="Gojo / Unlimited Void via Tenor">
   </a>
 </p>
 

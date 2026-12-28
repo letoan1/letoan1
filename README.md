@@ -7,10 +7,10 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/domain-expansion-gojo-satoru-satoru-gojo-the-strongest-jujutsu-sorcerer-jujutsu-kaisen-gif-13043548896363766693">
-    <img src="https://media1.tenor.com/m/tQP-nRIzY6UAAAAC/domain-expansion-gojo-satoru.gif" width="100%" alt="Gojo / Unlimited Void via Tenor">
+  <a href="https://tenor.com/view/killua-godspeed-gif-18471897">
+    <img src="https://media1.tenor.com/m/FNCsZ8mGT3kAAAAC/killua-godspeed.gif" width="100%" alt="Killua / Godspeed via Tenor">
   </a>
 </p>
 
-<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=a10dbf2a0f27aea3" width="100%" alt="GitHub stats — 2,532 lifetime commits, 1,437 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
+<a href="./scripts/README.md"><img src="https://raw.githubusercontent.com/letoan1/letoan1/main/status.svg?v=a853b85a33d95315" width="100%" alt="GitHub stats — 2,532 lifetime commits, 1,432 commits and 31 public pull requests in 12 months, 21 public original repos and 6 stars"></a>
 <!-- daily:end -->

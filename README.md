@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/killua-godspeed-gif-18471897">
-    <img src="https://media1.tenor.com/m/FNCsZ8mGT3kAAAAC/killua-godspeed.gif" width="100%" alt="Killua / Godspeed via Tenor">
+  <a href="https://tenor.com/view/mangekyou-sharingan-itachi-uchiha-gif-18922889">
+    <img src="https://media1.tenor.com/m/brABlzlHDZ8AAAAC/mangekyou-sharingan-itachi-uchiha.gif" width="100%" alt="Itachi / Mangekyo Sharingan via Tenor">
   </a>
 </p>
 

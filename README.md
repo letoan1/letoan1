@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/mangekyou-sharingan-itachi-uchiha-gif-18922889">
-    <img src="https://media1.tenor.com/m/brABlzlHDZ8AAAAC/mangekyou-sharingan-itachi-uchiha.gif" width="100%" alt="Itachi / Mangekyo Sharingan via Tenor">
+  <a href="https://tenor.com/view/aot-levi-attack-on-titan-levi-ackerman-odm-gear-gif-25312768">
+    <img src="https://media.tenor.com/IhMKTDeLzj8AAAAM/aot-levi.gif" width="100%" alt="Levi / Attack on Titan via Tenor">
   </a>
 </p>
 

@@ -7,8 +7,8 @@
 
 <!-- daily:start -->
 <p align="center">
-  <a href="https://tenor.com/view/aot-levi-attack-on-titan-levi-ackerman-odm-gear-gif-25312768">
-    <img src="https://media.tenor.com/IhMKTDeLzj8AAAAM/aot-levi.gif" width="100%" alt="Levi / Attack on Titan via Tenor">
+  <a href="https://tenor.com/view/sung-jin-woo-arise-hunter-rank-s-healer-gif-14686488094122688635">
+    <img src="https://media1.tenor.com/m/y9DjG_gvwHsAAAAd/sung-jin-woo-arise.gif" width="100%" alt="Sung Jinwoo / Solo Leveling via Tenor">
   </a>
 </p>
 
